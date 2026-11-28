@@ -6,7 +6,7 @@ body {
   align-items: center;
   justify-content: center;
   /* Fondo usando tu ecografía + filtro blanco semitransparente */
-  background-image: linear-gradient(rgba(255, 255, 255, 0.85), rgba(255, 255, 255, 0.85)), url('imagenes/ecografia.jpg');
+  background-image: linear-gradient(rgba(255, 255, 255, 0.85), rgba(255, 255, 255, 0.85)), url('ecografia.jpg');
   background-size: cover;
   background-position: center;
   background-attachment: fixed;
